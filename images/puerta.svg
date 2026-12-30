@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+<ellipse cx="120" cy="208" rx="112" ry="9" fill="#1d1433" opacity=".18"/>
+<path d="M10 92h48v114H10zM182 92h48v114h-48z" fill="#e0566f"/><path d="M42 92h16v114H42zM214 92h16v114h-16z" fill="#b93d56"/>
+<path d="M4 80h60v14H4zM176 80h60v14h-60z" fill="#1d1433"/>
+<path d="M58 206V104a62 62 0 0 1 124 0v102z" fill="#1d1433"/><path d="M68 206V106a52 52 0 0 1 104 0v100z" fill="#3a2a63"/>
+<path d="M84 206V68h8v138zM106 206V56h8v150zM128 206V56h8v150zM150 206V68h8v138z" fill="#d8d2e6"/>
+<path d="M90 128h60v48a8 8 0 0 1-8 8H98a8 8 0 0 1-8-8z" fill="#ffd24a"/><path d="M134 128h16v48a8 8 0 0 1-8 8h-8z" fill="#eab024"/>
+<path d="M102 128v-14a18 18 0 0 1 36 0v14" fill="none" stroke="#ffffff" stroke-width="8"/><circle cx="120" cy="150" r="7" fill="#1d1433"/><path d="M117 152h6v16h-6z" fill="#1d1433"/>
+<path d="M18 112h16v9H18zM26 134h16v9H26zM190 112h16v9h-16zM198 134h16v9h-16zM18 160h16v9H18zM190 160h16v9h-16z" fill="#fff" opacity=".25"/>
+</svg>
