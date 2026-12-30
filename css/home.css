@@ -1,0 +1,45 @@
+/* Página de inicio: el paisaje con las tres decisiones.
+   demo.html también carga este archivo para usar el mismo paisaje. */
+.cielo { background: linear-gradient(#b4e0ff, #eaf7ff 78%); overflow: hidden; position: relative; }
+.cielo .dos { padding-top: clamp(28px, 3.4vw, 60px); align-items: center; position: relative; }
+.nube { position: absolute; animation: flotar 26s ease-in-out infinite alternate; }
+@keyframes flotar { to { transform: translateX(70px); } }
+
+/* Todo se coloca en % porque el ancho del paisaje son los 100 puntos de riesgo */
+.paisaje { position: relative; height: clamp(250px, 25vw, 400px); margin-top: clamp(16px, 2.4vw, 44px); }
+.cielo .inicio { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.paisaje > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.paisaje > img { position: absolute; transform: translateX(-50%); width: auto; max-width: none; }
+.paisaje .edificio { height: 58%; }
+.paisaje .estaca { height: 34%; transform: none; }
+.paisaje .arbol { height: 34%; }
+.zona { position: absolute; bottom: 14px; padding-inline: 10px; text-align: center; line-height: 1.2; font-family: var(--titulos); font-weight: 800; font-size: clamp(1.1rem, 2.2vw, 1.8rem); }
+.zona small { display: block; font: 500 1rem/1.3 "Instrument Sans", sans-serif; }
+.pago {
+  position: absolute; bottom: 24%; width: 104px; height: 66px; margin-left: -52px; padding: 8px 12px;
+  border-radius: 10px; background: var(--tinta); color: var(--papel); box-shadow: 0 10px 18px rgb(29 20 51 / .35);
+  font: 800 2rem/1 var(--titulos); display: flex; align-items: flex-end; justify-content: flex-end;
+  transition: left .7s cubic-bezier(.3, .9, .3, 1);
+}
+.pago::before { content: ""; position: absolute; left: 12px; top: 12px; width: 20px; height: 15px; border-radius: 4px; background: var(--revisar); }
+.pago.salta { animation: saltar .7s; }
+@keyframes saltar { 40% { transform: translateY(-46px) rotate(-7deg); } 75% { transform: translateY(0) rotate(2deg); } 88% { transform: translateY(-8px); } }
+
+/* Los tres pedidos de ejemplo del inicio se mueven un poco */
+.pago.ejemplo { animation: mecer 3s ease-in-out infinite alternate; }
+@keyframes mecer { to { transform: translateY(-10px); } }
+
+/* Bandeja de pedidos de ejemplo */
+.bandeja { list-style: none; margin: 0; padding: 0; }
+.bandeja li { display: grid; grid-template-columns: 3.4rem minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 14px 0; border-top: 1px solid var(--linea); }
+.bandeja li:first-child { border-top: 0; }
+.nota-riesgo { display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; font: 800 1.3rem/1 var(--titulos); }
+
+@media (max-width: 760px) {
+  .cielo .inicio { grid-template-columns: minmax(0, 1fr); }
+  .nube, .paisaje .arbol, .zona small { display: none; }
+  .paisaje .edificio { height: 42%; }
+  .paisaje .estaca { height: 26%; }
+  .pago { width: 78px; height: 50px; margin-left: -39px; font-size: 1.5rem; }
+  .pago::before { width: 15px; height: 11px; left: 9px; top: 9px; }
+}
