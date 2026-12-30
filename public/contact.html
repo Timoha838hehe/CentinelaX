@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | CentinelaX</title>
+  <meta name="description" content="Pide información o una demo de CentinelaX.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/form.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="32" height="32">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="product.html">Producto</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="boton" href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada-dibujo">
+      <div class="contenedor">
+        <div class="texto">
+          <h1>Hablemos de tu tienda</h1>
+          <p class="entradilla">Pide una demo, pregunta lo que quieras o propón una colaboración.</p>
+        </div>
+        <img src="../images/buzon.svg" alt="" width="240" height="220">
+      </div>
+    </section>
+
+    <section class="contenedor dos" style="padding-block: 40px 80px">
+      <div>
+        <h2>Escríbenos</h2>
+        <p>Antes de escribir, quizá te sirvan las <a href="faq.html">preguntas frecuentes</a>.</p>
+        <p class="nota">Este formulario es una demostración: comprueba los datos en tu navegador, pero no los envía ni los guarda.</p>
+      </div>
+
+      <div>
+        <!-- novalidate: desactiva los avisos del navegador y usamos los de js/form.js -->
+        <form id="contacto" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required aria-describedby="error-nombre">
+            <p class="error" id="error-nombre" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="error-email">
+            <p class="error" id="error-email" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="motivo">Motivo</label>
+            <select id="motivo" name="motivo" required aria-describedby="error-motivo">
+              <option value="">Elige una opción</option>
+              <option value="info">Pedir información</option>
+              <option value="demo">Solicitar una demostración</option>
+              <option value="soporte">Resolver una duda</option>
+              <option value="socio">Proponer una colaboración</option>
+            </select>
+            <p class="error" id="error-motivo" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="empresa">Tienda <span id="empresa-opcional">(opcional)</span></label>
+            <input type="text" id="empresa" name="empresa" autocomplete="organization" aria-describedby="error-empresa">
+            <p class="error" id="error-empresa" role="alert"></p>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="contador error-mensaje"></textarea>
+            <span class="nota" id="contador">0 caracteres</span>
+            <p class="error" id="error-mensaje" role="alert"></p>
+          </div>
+          <div class="campo">
+            <div class="casilla">
+              <input type="checkbox" id="privacidad" name="privacidad" required aria-describedby="error-privacidad">
+              <label for="privacidad">He leído y acepto la <a href="legal.html#privacidad">política de privacidad</a>.</label>
+            </div>
+            <p class="error" id="error-privacidad" role="alert"></p>
+          </div>
+          <button class="boton" type="submit">Enviar mensaje</button>
+        </form>
+
+        <div class="exito" id="exito" tabindex="-1" role="status" hidden>
+          <h2>Todo correcto, <span id="exito-nombre"></span></h2>
+          <p>Este es tu mensaje. En una web real te responderíamos por correo. Como esto es una demostración, no se ha enviado nada.</p>
+          <dl>
+            <dt>Correo</dt><dd id="exito-email"></dd>
+            <dt>Motivo</dt><dd id="exito-motivo"></dd>
+            <dt>Mensaje</dt><dd id="exito-mensaje"></dd>
+          </dl>
+          <button class="boton" type="button" id="otro-mensaje">Escribir otro mensaje</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="product.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="startup.html">La startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="contact.html">Contacto</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="legal.html">Información legal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
