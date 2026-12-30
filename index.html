@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CentinelaX | Antifraude para tiendas pequeñas</title>
+  <meta name="description" content="CentinelaX puntúa cada pedido de tu tienda online de 0 a 100 y te recomienda qué hacer.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="" width="32" height="32">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="public/product.html">Producto</a></li>
+          <li><a href="public/demo.html">Demo</a></li>
+          <li><a href="public/startup.html">Startup</a></li>
+          <li><a href="public/team.html">Equipo</a></li>
+          <li><a href="public/blog.html">Blog</a></li>
+          <li><a class="boton" href="public/contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="cielo">
+      <img class="nube" src="images/nube.svg" alt="" width="140" height="62" style="left: 92%; top: 9%">
+      <div class="contenedor dos inicio">
+        <div>
+          <h1>Descubre el fraude antes de enviar el pedido</h1>
+          <p class="entradilla">CentinelaX puntúa cada pedido de tu tienda online de 0 a 100, te recomienda qué hacer y te explica por qué.</p>
+          <div class="botones">
+            <a class="boton" href="public/demo.html">Probar la demo</a>
+            <a class="boton boton-claro" href="public/product.html">Ver el producto</a>
+          </div>
+        </div>
+        <div class="ficha">
+          <h2 style="font-size: 1.5rem">Pedidos de hoy</h2>
+          <ul class="bandeja">
+            <li><span class="nota-riesgo fondo-aprobar">12</span><span>Zapatillas, 45 €</span><strong>Aprobar</strong></li>
+            <li><span class="nota-riesgo fondo-revisar">54</span><span>Reloj, 190 €</span><strong>Revisar</strong></li>
+            <li><span class="nota-riesgo fondo-bloquear">89</span><span>Dos móviles, 780 €</span><strong>Bloquear</strong></li>
+          </ul>
+          <p class="nota">Pedidos inventados.</p>
+        </div>
+      </div>
+
+      <div class="paisaje">
+        <img class="arbol" src="images/arboles.svg" alt="" style="left: 31%; bottom: 62%">
+        <img class="arbol" src="images/arboles.svg" alt="" style="left: 97%; bottom: 62%">
+        <img class="estaca" src="images/estaca.svg" alt="" style="left: calc(40% - 12px); bottom: 57%">
+        <img class="estaca" src="images/estaca.svg" alt="" style="left: calc(70% - 12px); bottom: 55%">
+        <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#7fd6b8" d="M0 118C120 82 280 104 400 121V300H0z"/>
+          <path fill="#ffd24a" d="M400 121C500 136 600 146 700 127V300H400z"/>
+          <path fill="#ff7d92" d="M700 127C800 106 900 96 1000 116V300H700z"/>
+          <g fill="none" stroke="#1d1433" stroke-opacity=".1" stroke-width="3">
+            <path d="M0 176C130 138 280 160 400 178M0 236C140 200 280 220 400 238M400 178C500 194 600 204 700 186M400 238C500 254 600 262 700 246M700 186C800 166 900 156 1000 174M700 246C800 226 900 216 1000 234" vector-effect="non-scaling-stroke"/>
+          </g>
+          <g stroke="#1d1433" stroke-width="3" stroke-dasharray="9 7"><path d="M400 121V300M700 127V300" vector-effect="non-scaling-stroke"/></g>
+        </svg>
+        <img class="edificio" src="images/tienda.svg" alt="" style="left: 16%; bottom: 52%">
+        <img class="edificio" src="images/control.svg" alt="" style="left: 56%; bottom: 44%">
+        <img class="edificio" src="images/puerta.svg" alt="" style="left: 85%; bottom: 52%">
+        <div class="pago ejemplo" style="left: 12%; animation-delay: -0s" aria-hidden="true">12</div>
+        <div class="pago ejemplo" style="left: 54%; animation-delay: -1s" aria-hidden="true">54</div>
+        <div class="pago ejemplo" style="left: 89%; animation-delay: -2s" aria-hidden="true">89</div>
+        <div class="zona" style="left: 0; width: 40%">Aprobar <small>De 0 a 39 puntos</small></div>
+        <div class="zona" style="left: 40%; width: 30%">Revisar <small>De 40 a 69 puntos</small></div>
+        <div class="zona" style="left: 70%; width: 30%">Bloquear <small>Desde 70 puntos</small></div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <h2>Hecho para tiendas sin equipo antifraude</h2>
+      <div class="tarjetas tres">
+        <div class="ficha menta"><h3>Ahorra disgustos</h3><p>Te avisa de los pedidos sospechosos antes de que salga el paquete.</p></div>
+        <div class="ficha sol"><h3>Sabes el motivo</h3><p>Cada puntuación llega con las señales que la han subido, en lenguaje normal.</p></div>
+        <div class="ficha rosa"><h3>Decides tú</h3><p>CentinelaX recomienda. Aprobar o cancelar un pedido siempre es cosa tuya.</p></div>
+      </div>
+    </section>
+
+    <section class="colina fondo-tinta">
+      <div class="contenedor dos">
+        <div>
+          <h2>4.200 M€ perdidos en un año</h2>
+          <p>Es el fraude en pagos del Espacio Económico Europeo en 2024. El año anterior fueron 3.500 M€.</p>
+          <p class="nota" style="color: #cfc8de">Fuente: <a href="https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr251215~e133d9d683.en.html">EBA y BCE, diciembre de 2025</a>.</p>
+        </div>
+        <div>
+          <p>Las grandes empresas tienen equipos que vigilan esto a diario. Una tienda pequeña suele enterarse cuando el dinero ya no está.</p>
+          <p>Nuestra misión es que también pueda protegerse, sin contratar a nadie.</p>
+          <a class="boton boton-claro" href="public/startup.html">Conoce la startup</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <h2>Sigue explorando</h2>
+      <div class="tarjetas tres">
+        <a class="ficha" href="public/demo.html"><img src="images/control.svg" alt="" width="240" height="220"><h3>Demo</h3><p>Cambia un pedido y mira cómo sube o baja su riesgo.</p></a>
+        <a class="ficha" href="public/product.html#planes"><img src="images/tienda.svg" alt="" width="240" height="220"><h3>Planes</h3><p>Gratis hasta 50 pedidos al mes.</p></a>
+        <a class="ficha" href="public/team.html"><img src="images/campamento.svg" alt="" width="240" height="220"><h3>Equipo</h3><p>Las tres personas que hay detrás.</p></a>
+      </div>
+    </section>
+
+    <section class="colina fondo-revisar">
+      <div class="contenedor">
+        <h2>¿Lo probamos con tu tienda?</h2>
+        <p>Cuéntanos qué vendes y te enseñamos cómo puntuaría CentinelaX tus pedidos.</p>
+        <a class="boton" href="public/contact.html?motivo=demo">Pedir una demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="public/product.html">Cómo funciona</a></li>
+          <li><a href="public/demo.html">Demo</a></li>
+          <li><a href="public/product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="public/startup.html">La startup</a></li>
+          <li><a href="public/team.html">Equipo</a></li>
+          <li><a href="public/blog.html">Blog</a></li>
+          <li><a href="public/partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="public/contact.html">Contacto</a></li>
+          <li><a href="public/faq.html">Preguntas frecuentes</a></li>
+          <li><a href="public/legal.html">Información legal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
