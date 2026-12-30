@@ -9,11 +9,25 @@ Práctica 2, «Tu primera startup digital». Universidad Francisco de Vitoria.
 
 ## Diseño del producto
 
-`[COMPLETAR: Mateo]`
+CentinelaX nace de la investigación sobre detección de fraude de la Práctica 1. Se dirige a autónomos, marcas y pequeñas tiendas online que no disponen de un equipo especializado en seguridad. El problema es que pueden enviar un pedido fraudulento antes de detectar el riesgo, o dedicar demasiado tiempo a revisar compras normales.
+
+Nuestra propuesta es una evaluación orientativa de cada pedido, de 0 a 100, a partir de señales como importe, coincidencia entre países de pago y envío, hora e intentos de pago. Explicamos qué reglas han influido y recomendamos aprobar, revisar o bloquear. La tienda conserva la decisión final: la demo no bloquea pedidos reales ni es un sistema validado.
+
+### Modelo de negocio
+
+| Plan | Precio mensual | Pedidos al mes |
+| --- | ---: | ---: |
+| Gratis | 0 € | Hasta 50 |
+| Pro | 19 € | Hasta 1.000 |
+| Business | 49 € | Hasta 5.000 |
+
+El plan Gratis permite conocer el producto; Pro se orienta a comercios con actividad regular y Business a tiendas con mayor volumen. Por encima de 5.000 pedidos se propone contactar. Los precios son hipótesis académicas, no ofertas comerciales ni un estudio de costes validado.
 
 ## Criterios de asignación de roles
 
-`[COMPLETAR: Mateo]`
+- **Mateo Rodríguez Paramo (CEO, COO y CFO):** por su experiencia dirigiendo y diseñando para Bondieu y por su interés en organizar proyectos, asume estrategia, coordinación, precios, socios y documentación. [LinkedIn](https://www.linkedin.com/in/mateo-rodriguez-paramo-074570437/).
+- **Tymofii Dumanskyi (CTO y CPO):** asume la arquitectura, el repositorio, la implementación de la demo y la definición de las funcionalidades del producto.
+- **Guillermo Díaz Guerra (CMO y UX/UI Lead):** se encarga de la identidad visual, la comunicación, los contenidos y la experiencia del usuario.
 
 ## Mapa de navegación
 
@@ -37,10 +51,11 @@ index.html
   - `banco.js`: prueba 1.000 pedidos inventados y los dibuja en un `canvas`.
   - `form.js`: valida el formulario.
   - `pricing.js`: recomienda un plan.
+  - `finance.js`: calcula facturación, costes hipotéticos y margen de un escenario ficticio.
   - `blog.js`: carga y filtra las noticias.
 - **JSON:** las noticias están en `data/blog.json`, separadas del código.
 - **Git, GitHub y GitHub Pages:** control de versiones y publicación.
-- **Inteligencia artificial:** usamos Claude para apoyar el diseño, el código y los textos.
+- **Inteligencia artificial:** usamos Claude y ChatGPT como apoyo para el diseño, el código y los textos.
 
 ## Estructura del repositorio
 
@@ -73,7 +88,14 @@ CentinelaX/
 
 ## Selección de socios
 
-`[COMPLETAR: Mateo]`
+Seleccionamos cuatro referentes reales del sector; CentinelaX no mantiene acuerdos comerciales con ellos.
+
+| Empresa | Relación con el producto | Web |
+| --- | --- | --- |
+| Stripe Radar | Prevención de fraude integrada en una plataforma de pagos. | [Stripe Radar](https://stripe.com/radar) |
+| SEON | Prevención del fraude en negocios digitales y comercio electrónico. | [SEON](https://seon.io) |
+| Sift | Protección antifraude en operaciones digitales. | [Sift](https://sift.com) |
+| Feedzai | Prevención de fraude en servicios financieros y pagos. | [Feedzai](https://feedzai.com) |
 
 ## Identidad visual y marca
 
@@ -81,12 +103,16 @@ CentinelaX/
 
 ## Descripción del trabajo realizado
 
-`[COMPLETAR: Mateo]`
+Organizamos las tareas según los roles y acordamos trabajar por ramas, con commits diferenciados, pushes y pull requests revisadas antes de fusionar a main. Tymo preparó la estructura común, los estilos, el inicio, el producto, la demo, el contacto y su perfil. Mateo se encarga de startup, organigrama, socios, legal, recomendador, catálogo, perfil y coordinación de la entrega. Guille se encarga de identidad visual, blog y preguntas frecuentes.
+
+En la página de producto, Tymo dejó preparados el campo de pedidos y el espacio para el resultado. Mateo conectó el recomendador mediante los identificadores existentes. Así, al pasar de 50 a 51 pedidos mensuales, la recomendación cambia de Gratis a Pro. En la página de la startup, el simulador calcula el margen restando los costes fijos y variables de la facturación mensual. Los costes son supuestos académicos.
 
 ## Aprendizajes
 
-`[COMPLETAR: los tres, una o dos frases cada uno]`
+- **Mateo:** aprendí a conectar mi JavaScript con el HTML de otro compañero mediante identificadores comunes y a comprobar los límites de cada plan.
+- **Tymofii:** [Completar con su aprendizaje real].
+- **Guillermo:** [Completar con su aprendizaje real].
 
 ## Conclusiones
 
-`[COMPLETAR: Mateo]`
+La práctica permite transformar el estudio del fraude en un producto digital con un usuario objetivo, una propuesta de valor y un modelo de negocio. La web estática resulta adecuada para presentar la idea y probar interacciones sin servidor, pero la puntuación sigue siendo orientativa y no sustituye un sistema de prevención validado. La colaboración mediante ramas ayuda a distinguir aportaciones y reducir conflictos; su éxito depende de integrar, probar y explicar el resultado conjuntamente.
