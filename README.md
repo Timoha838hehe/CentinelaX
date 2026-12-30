@@ -153,3 +153,12 @@ Si siguiéramos con el proyecto, probaríamos la demo con personas que lleven ti
 - **Cómo lo comprobé:** Abriendo las fuentes y leyendo su contenido para comprobar su veracidad.
 - **Por qué esta herramienta y no otra:** Me da enlaces a las fuentes, que puedo comprobar, y es un gran apoyo para explicarme lo que no entiendo y aprender mientras hago el trabajo.
 - **Reflexión crítica:** Me ayudó mucho en el trabajo técnico, pues al ser el primer trabajo real que hago con algunas de estas herramientas necesité asistencia para entenderlas y usarlas. También hizo mucho más fácil encontrar la información, después revisé las fuentes para comprobar su veracidad. Aunque falló en apartados estéticos, algunas instrucciones de cómo abrir o subir documentos.
+
+### Tymo
+
+- **Herramienta y versión:** Claude de Anthropic, mediante una suscripción de pago.
+- **Dónde se usó:** Principalmente en la organización de los archivos del proyecto, el desarrollo de la página principal, la demo de detección de fraude, el banco de pruebas, la validación del formulario y la resolución de errores de JavaScript y CSS.
+- **Qué hice yo:** Definir el funcionamiento de la aplicación, decidir qué características debía tener el producto, organizar el repositorio y adaptar el código a las necesidades del proyecto y del resto del equipo.
+- **Cómo lo comprobé:** Probando diferentes combinaciones de pedidos en la demo, cambiando los valores de entrada, comprobando los resultados y revisando que el formulario detectase los datos incorrectos.
+- **Por qué esta herramienta y no otra:** Me resultaba cómoda para trabajar con varios archivos de código y entender cómo se relacionaban entre ellos. También podía pedirle que me explicase determinados errores de forma más sencilla.
+- **Reflexión crítica:** Al ser uno de nuestros primeros proyectos web en grupo, la inteligencia artificial me ha ayudado bastante a entender conceptos que todavía no dominaba. Una de las dificultades ha sido conseguir que todas las partes funcionasen juntas, sobre todo al modificar archivos que dependían de otros. Creo que ha sido una herramienta útil para aprender, aunque es necesario entender el código antes de incorporarlo al proyecto.
