@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo | CentinelaX</title>
+  <meta name="description" content="Prueba cómo CentinelaX puntúa un pedido de 0 a 100.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/demo.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/demo.js" defer></script>
+  <script src="../js/banco.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="32" height="32">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="product.html">Producto</a></li>
+          <li><a href="demo.html" aria-current="page">Demo</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="boton" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- La puntuación y los controles están en js/demo.js -->
+    <section class="cielo">
+      <div class="contenedor dos inicio">
+        <div>
+          <h1>Mueve el pedido y mira dónde cae</h1>
+          <p class="entradilla">Elige un ejemplo o cambia los datos. La nota va de 0 a 100 y cada señal suma puntos.</p>
+          <div class="opciones" role="group" aria-label="Ejemplos de pedido" style="margin-top: 26px">
+            <button type="button" data-ejemplo="normal" aria-pressed="false">Pedido normal</button>
+            <button type="button" data-ejemplo="regalo" aria-pressed="false">Regalo al extranjero</button>
+            <button type="button" data-ejemplo="robada" aria-pressed="true">Tarjeta robada</button>
+          </div>
+        </div>
+        <div class="veredicto" aria-live="polite">
+          <h2><span class="sello bloquear" id="sello"></span><span id="decision-titulo">Bloquear: 84 de 100</span></h2>
+          <p id="decision-texto">Recomendamos no enviarlo. La decisión es tuya.</p>
+          <ul class="motivos" id="motivos">
+            <li>Importe superior a lo habitual <b>+15</b></li>
+            <li>El país de envío no es el de la tarjeta <b>+25</b></li>
+            <li>Pedido hecho de madrugada <b>+10</b></li>
+            <li>Cuatro o más intentos de pago <b>+30</b></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="paisaje">
+        <img class="arbol" src="../images/arboles.svg" alt="" style="left: 31%; bottom: 62%">
+        <img class="arbol" src="../images/arboles.svg" alt="" style="left: 97%; bottom: 62%">
+        <img class="estaca" src="../images/estaca.svg" alt="" style="left: calc(40% - 12px); bottom: 57%">
+        <img class="estaca" src="../images/estaca.svg" alt="" style="left: calc(70% - 12px); bottom: 55%">
+        <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#7fd6b8" d="M0 118C120 82 280 104 400 121V300H0z"/>
+          <path fill="#ffd24a" d="M400 121C500 136 600 146 700 127V300H400z"/>
+          <path fill="#ff7d92" d="M700 127C800 106 900 96 1000 116V300H700z"/>
+          <g fill="none" stroke="#1d1433" stroke-opacity=".1" stroke-width="3">
+            <path d="M0 176C130 138 280 160 400 178M0 236C140 200 280 220 400 238M400 178C500 194 600 204 700 186M400 238C500 254 600 262 700 246M700 186C800 166 900 156 1000 174M700 246C800 226 900 216 1000 234" vector-effect="non-scaling-stroke"/>
+          </g>
+          <g stroke="#1d1433" stroke-width="3" stroke-dasharray="9 7"><path d="M400 121V300M700 127V300" vector-effect="non-scaling-stroke"/></g>
+        </svg>
+        <img class="edificio" src="../images/tienda.svg" alt="" style="left: 16%; bottom: 52%">
+        <img class="edificio" src="../images/control.svg" alt="" style="left: 56%; bottom: 44%">
+        <img class="edificio" src="../images/puerta.svg" alt="" style="left: 85%; bottom: 52%">
+        <div class="pago" id="pago" style="left: 84%" aria-hidden="true">84</div>
+        <div class="zona" style="left: 0; width: 40%">Aprobar <small>De 0 a 39 puntos</small></div>
+        <div class="zona" style="left: 40%; width: 30%">Revisar <small>De 40 a 69 puntos</small></div>
+        <div class="zona" style="left: 70%; width: 30%">Bloquear <small>Desde 70 puntos</small></div>
+      </div>
+    </section>
+
+    <section class="contenedor" style="padding-block: 40px 0">
+      <h2>Datos del pedido</h2>
+      <form id="simulador">
+        <div class="controles">
+          <div>
+            <label for="importe">Importe <output id="v-importe" for="importe">320 €</output></label>
+            <input type="range" id="importe" name="importe" min="5" max="1500" step="5" value="320">
+          </div>
+          <div>
+            <label for="hora">Hora <output id="v-hora" for="hora">3:00</output></label>
+            <input type="range" id="hora" name="hora" min="0" max="23" value="3">
+          </div>
+          <div>
+            <label for="intentos">Intentos de pago <output id="v-intentos" for="intentos">5</output></label>
+            <input type="range" id="intentos" name="intentos" min="1" max="6" value="5">
+          </div>
+          <div class="campo">
+            <label for="pais">País de envío y de la tarjeta</label>
+            <select id="pais" name="pais">
+              <option value="coincide">Coinciden</option>
+              <option value="distinto" selected>Son distintos</option>
+            </select>
+          </div>
+        </div>
+      </form>
+      <p class="nota" style="margin-top: 20px">Demo orientativa con reglas sencillas. La tienda de ejemplo vende 60 € de media y todo pedido parte de 4 puntos. No se envía ni se guarda ningún dato.</p>
+    </section>
+
+    <!-- Banco de pruebas (extra): js/banco.js -->
+    <section class="seccion contenedor">
+      <h2>¿Y con mil pedidos a la vez?</h2>
+      <p>Los puntos blancos son clientes y los oscuros, estafadores. Mueve los límites: si eres más estricto, frenas más fraude pero molestas a más gente.</p>
+      <div class="banco">
+        <div class="campo-pruebas"><canvas id="campo-pruebas" role="img" aria-label="Mil pedidos repartidos según su riesgo. El resultado se resume en las cifras de abajo."></canvas></div>
+        <div class="banco-mandos">
+          <div class="controles">
+            <div>
+              <label for="limite-revisar">Revisar desde <output id="v-revisar" for="limite-revisar">40</output></label>
+              <input type="range" id="limite-revisar" min="5" max="90" value="40">
+            </div>
+            <div>
+              <label for="limite-bloquear">Bloquear desde <output id="v-bloquear" for="limite-bloquear">70</output></label>
+              <input type="range" id="limite-bloquear" min="10" max="95" value="70">
+            </div>
+          </div>
+          <dl class="marcador">
+            <div><dt>fraudes detectados</dt><dd id="frenados">0</dd></div>
+            <div><dt>fraudes que se cuelan</dt><dd id="colados">0</dd></div>
+            <div><dt>clientes que hay que revisar</dt><dd id="molestados">0</dd></div>
+            <div><dt>clientes bloqueados por error</dt><dd id="bloqueados">0</dd></div>
+          </dl>
+          <div class="botones">
+            <button class="boton" type="button" id="nuevos-pedidos">Probar otros 1.000 pedidos</button>
+            <button class="boton boton-claro" type="button" id="recomendado">Volver a 40 y 70</button>
+          </div>
+          <p class="nota" style="margin-top: 20px">Datos inventados: uno de cada veinte pedidos es fraude, mucho más que en la realidad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="colina fondo-revisar">
+      <div class="contenedor">
+        <h2>¿Lo probamos con tu tienda?</h2>
+        <p>Cuéntanos qué vendes y te enseñamos cómo puntuaría CentinelaX tus pedidos.</p>
+        <a class="boton" href="contact.html?motivo=demo">Pedir una demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="product.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="startup.html">La startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="contact.html">Contacto</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="legal.html">Información legal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

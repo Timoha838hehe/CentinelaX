@@ -1,0 +1,23 @@
+/* Demo: resultado del pedido y banco de pruebas */
+.veredicto { background: var(--papel); border-radius: var(--radio); padding: clamp(20px, 2.6vw, 30px); box-shadow: var(--sombra); }
+.veredicto h2 { font-size: clamp(1.4rem, 2.2vw, 1.75rem); margin-bottom: .35em; }
+.sello { display: inline-block; width: .7em; height: .7em; border-radius: 50%; margin-right: .3em; background: var(--aprobar); box-shadow: inset 0 0 0 2px var(--tinta); }
+.sello.revisar { background: var(--revisar); }
+.sello.bloquear { background: var(--bloquear); }
+.motivos { list-style: none; padding: 0; margin: 0; min-height: 9.6em; font-size: 1rem; }
+.motivos li { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; border-top: 1px solid var(--linea); }
+.motivos b { white-space: nowrap; }
+
+.banco { border-radius: var(--radio); overflow: hidden; box-shadow: var(--sombra); background: var(--papel); }
+.campo-pruebas { position: relative; height: clamp(220px, 28vw, 330px); }
+.campo-pruebas canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.banco-mandos { padding: clamp(20px, 3vw, 36px); }
+.marcador { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 28px 0 0; }
+.marcador dt { font-size: 1rem; line-height: 1.35; }
+.marcador dd { margin: 0; font: 800 clamp(2rem, 4vw, 3rem)/1 var(--titulos); }
+.marcador > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
+
+@media (max-width: 760px) {
+  .motivos { min-height: 0; }
+  .marcador { grid-template-columns: 1fr 1fr; }
+}
