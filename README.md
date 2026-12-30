@@ -9,11 +9,25 @@ Práctica 2, «Tu primera startup digital». Universidad Francisco de Vitoria.
 
 ## Diseño del producto
 
-`[COMPLETAR: Mateo]`
+CentinelaX nace de la investigación sobre detección de fraude de la Práctica 1. Se dirige a autónomos, marcas y pequeñas tiendas online que no disponen de un equipo especializado en seguridad. El problema es que pueden enviar un pedido fraudulento antes de detectar el riesgo, o dedicar demasiado tiempo a revisar compras normales.
+
+Nuestra propuesta es una evaluación orientativa de cada pedido, de 0 a 100, a partir de señales como importe, coincidencia entre países de pago y envío, hora e intentos de pago. Explicamos qué reglas han influido y recomendamos aprobar, revisar o bloquear. La tienda conserva la decisión final: la demo no bloquea pedidos reales ni es un sistema validado.
+
+### Modelo de negocio
+
+| Plan | Precio mensual | Pedidos al mes |
+| --- | ---: | ---: |
+| Gratis | 0 € | Hasta 50 |
+| Pro | 19 € | Hasta 1.000 |
+| Business | 49 € | Hasta 5.000 |
+
+El plan Gratis permite conocer el producto; Pro se orienta a comercios con actividad regular y Business a tiendas con mayor volumen. Por encima de 5.000 pedidos se propone contactar. Los precios son hipótesis académicas, no ofertas comerciales ni un estudio de costes validado.
 
 ## Criterios de asignación de roles
 
-`[COMPLETAR: Mateo]`
+- **Mateo Rodríguez Paramo (CEO, COO y CFO):** por su experiencia dirigiendo y diseñando para Bondieu y por su interés en organizar proyectos, asume estrategia, coordinación, precios, socios y documentación. [LinkedIn](https://www.linkedin.com/in/mateo-rodriguez-paramo-074570437/).
+- **Tymofii Dumanskyi (CTO y CPO):** asume la arquitectura, el repositorio, la implementación de la demo y la definición de las funcionalidades del producto.
+- **Guillermo Díaz Guerra (CMO y UX/UI Lead):** se encarga de la identidad visual, la comunicación, los contenidos y la experiencia del usuario.
 
 ## Mapa de navegación
 
@@ -37,10 +51,11 @@ index.html
   - `banco.js`: prueba 1.000 pedidos inventados y los dibuja en un `canvas`.
   - `form.js`: valida el formulario.
   - `pricing.js`: recomienda un plan.
+  - `finance.js`: calcula facturación, costes hipotéticos y margen de un escenario ficticio.
   - `blog.js`: carga y filtra las noticias.
 - **JSON:** las noticias están en `data/blog.json`, separadas del código.
 - **Git, GitHub y GitHub Pages:** control de versiones y publicación.
-- **Inteligencia artificial:** usamos Claude para apoyar el diseño, el código y los textos.
+- **Inteligencia artificial:** usamos Claude y ChatGPT como apoyo para el diseño, el código y los textos.
 
 ## Estructura del repositorio
 
@@ -73,11 +88,18 @@ CentinelaX/
 
 ## Selección de socios
 
-`[COMPLETAR: Mateo]`
+Seleccionamos cuatro referentes reales del sector; CentinelaX no mantiene acuerdos comerciales con ellos.
+
+| Empresa | Relación con el producto | Web |
+| --- | --- | --- |
+| Stripe Radar | Prevención de fraude integrada en una plataforma de pagos. | [Stripe Radar](https://stripe.com/radar) |
+| SEON | Prevención del fraude en negocios digitales y comercio electrónico. | [SEON](https://seon.io) |
+| Sift | Protección antifraude en operaciones digitales. | [Sift](https://sift.com) |
+| Feedzai | Prevención de fraude en servicios financieros y pagos. | [Feedzai](https://feedzai.com) |
 
 ## Identidad visual y marca
 
-La marca parte de la palabra «centinela», alguien que vigila por esto mismo el logo es un escudo con un ojo.
+La marca parte de la palabra «centinela», alguien que vigila. Por eso el logo es un escudo con un ojo.
 
 - **Violeta oscuro `#1D1433`**: textos, botones y logo.
 - **Verde `#7FD6B8`, amarillo `#FFD24A` y rosa `#FF7D92`**: aprobar, revisar y bloquear. Siempre van junto a la palabra, para no depender solo del color.
@@ -85,7 +107,7 @@ La marca parte de la palabra «centinela», alguien que vigila por esto mismo el
 
 Los colores están definidos como variables en `css/style.css`. El logo, los iconos y las ilustraciones son SVG y los mockups, WebP, para que pesen poco.
 
-En mi primera versión el logo era una torre de vigilancia, elegida tras ponderar distintas opciones, y el color principal era el azul por la sensación de tranquilidad y seguridad que se le suele atribuir. Al juntar las partes, elegimos el escudo de la web de Tymo y adaptamos las imágenes a sus colores, este cambio fue hecho viendo el diseño  de la web, utilizar solo el color azul podía dar un resultado monótono, aburrido y hacer que fuese de lectura más densa, al incluir los colores previamente mencionados solucionamos estos errores. También cambiamos el logo de la torre al escudo puesto que representaba mejor el propósito de defender vigilando.
+En la primera versión, Guille diseñó una torre de vigilancia en azul porque le transmitía seguridad. Al juntar las páginas, vimos que con un solo color costaba distinguir las tres decisiones. Mantuvimos el escudo con el ojo que había propuesto Tymo porque reunía las ideas de vigilancia y protección, y adaptamos las ilustraciones a la paleta común.
 
 - **Público:** personas que llevan una tienda online pequeña y no tienen equipo antifraude.
 - **Mensaje:** puntuamos cada pedido y te explicamos el porqué.
@@ -94,19 +116,34 @@ En mi primera versión el logo era una torre de vigilancia, elegida tras pondera
 
 ## Descripción del trabajo realizado
 
-`[COMPLETAR: Mateo]`
+Organizamos las tareas según los roles y acordamos trabajar por ramas, con commits diferenciados, pushes y pull requests revisadas antes de fusionar a main. Tymo preparó la estructura común, los estilos, el inicio, el producto, la demo, el contacto y su perfil. Mateo se encarga de startup, organigrama, socios, legal, recomendador, catálogo, perfil y coordinación de la entrega. Guille se encarga de identidad visual, blog y preguntas frecuentes.
+
+En la página de producto, Tymo dejó preparados el campo de pedidos y el espacio para el resultado. Mateo conectó el recomendador mediante los identificadores existentes. Así, al pasar de 50 a 51 pedidos mensuales, la recomendación cambia de Gratis a Pro. En la página de la startup, el simulador calcula el margen restando los costes fijos y variables de la facturación mensual. Los costes son supuestos académicos.
 
 ## Aprendizajes
 
-- **Mateo:** `[COMPLETAR: Mateo]`
-- **Tymo:** `[COMPLETAR: Tymo]`
-- **Guille:** Utilización de Visual Studio Code y GitHub, el coordinar el trabajo para que quede de forma cohesionada y tenga toda la web la misma estética fueron las partes en las que más me atascé, además de errores al utilizar Visual Studio y  GitHub por no haber trabajado antes con estas herramientas los cuales Claude fue explicándome y ayudándome a solucionar a lo largo del trabajo.
+- **Mateo:** Al guardar los dos últimos commits en la rama equivocada, aprendí a mirar en qué rama estaba con `git status` y a comprobar con `git log` dónde se habían guardado. También aprendí a conectar el recomendador con el HTML de Tymo usando los mismos identificadores.
+- **Tymo:** Lo que más me ayudó a entender JavaScript fue hacer que, al cambiar los datos de un pedido, se actualizaran tanto la puntuación como los motivos. También aprendí a separar el código de la demo del banco de pruebas para poder probar muchos pedidos sin introducirlos uno a uno.
+- **Guille:** Lo que más me costó fue aprender a usar Visual Studio Code y GitHub a la vez que intentábamos que las páginas de los tres tuviesen el mismo estilo. Cuando me atascaba, le pedía a Claude que me explicase el error y cómo solucionarlo.
 
 ## Conclusiones
 
-`[COMPLETAR: Mateo]`
+En la primera práctica investigamos cómo se detecta el fraude. En esta tuvimos que pensar qué le serviría a alguien que lleva una tienda pequeña. Por ejemplo, si el país de la tarjeta y el del envío son distintos, puede que alguien esté comprando un regalo para otra persona. Por eso decidimos mostrar los motivos de la puntuación y dejar que la tienda tome la decisión.
+
+Al juntar las páginas vimos que nos habría ahorrado tiempo acordar antes algunos detalles, como el logo y los colores. En cambio, repartirnos el recomendador funcionó bien porque ya sabíamos qué campo iba a leer el JavaScript y dónde se mostraría el resultado.
+
+Si siguiéramos con el proyecto, probaríamos la demo con personas que lleven tiendas online para ver si entienden las recomendaciones. Los 1.000 pedidos inventados nos permiten ver cómo se comportan las reglas, pero no sabemos cuántos pedidos legítimos marcarían por error en una tienda real.
 
 ## Uso de inteligencia artificial
+
+### Mateo
+
+- **Herramienta utilizada:** ChatGPT (OpenAI).
+- **Dónde la usé:** para organizar mis tareas, preparar textos y código de mis páginas, trabajar en el recomendador y el simulador económico y entender los comandos de Git.
+- **Qué hice yo:** incorporé los archivos al proyecto, organicé mis cambios en tres ramas y subí los commits a GitHub.
+- **Cómo lo comprobé:** comparé los mensajes de Git Bash con lo que esperaba ver. Así localicé los dos commits que había hecho en `main` y comprobé que también estaban en `mateo/perfil` después de subirlos.
+- **Por qué la elegí:** podía pegar el resultado de la terminal y pedir que me explicara el siguiente paso.
+- **Reflexión crítica:** algunas instrucciones partían de una versión anterior del proyecto. Por ejemplo, al revisar el HTML de Tymo vimos que el campo del recomendador ya estaba creado. Si hubiese pegado el bloque entero otra vez, habría acabado con dos campos iguales.
 
 ### Guille
 
