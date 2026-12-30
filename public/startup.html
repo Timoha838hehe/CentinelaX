@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La startup | CentinelaX</title>
+  <meta name="description" content="Misión, visión, objetivos, historia y estructura de CentinelaX.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/profesional.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/finance.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../index.html">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="product.html">Producto</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="startup.html" aria-current="page">Startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="boton" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada-dibujo">
+      <div class="contenedor">
+        <div class="texto">
+          <h1>Un vigilante para la tienda de barrio que vende por internet</h1>
+          <p class="entradilla">CentinelaX nace para que protegerse del fraude no sea solo cosa de empresas grandes.</p>
+        </div>
+        <img src="../images/torre.svg" alt="" width="240" height="220">
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <div class="tarjetas">
+        <div class="ficha menta"><h2>Misión</h2><p>Que una tienda pequeña pueda protegerse del fraude sin un equipo experto.</p></div>
+        <div class="ficha sol"><h2>Visión</h2><p>Ser la herramienta antifraude de referencia del pequeño comercio en España.</p></div>
+      </div>
+    </section>
+    <section class="contenedor">
+      <h2>Objetivos</h2>
+      <div class="tarjetas tres">
+        <div class="ficha"><h3>Demo funcional</h3><p>Que cualquiera pueda probar la puntuación sin registrarse.</p></div>
+        <div class="ficha"><h3>Mensajes claros</h3><p>Que cada nota se entienda sin saber de fraude.</p></div>
+        <div class="ficha"><h3>Planes asequibles</h3><p>Desde 0 € al mes, según los pedidos.</p></div>
+      </div>
+    </section>
+    <section class="seccion contenedor">
+      <h2>Historia</h2>
+      <dl class="filas">
+        <div><dt>Noviembre de 2026</dt><dd>Investigamos la detección de fraude en la Práctica 1.</dd></div>
+        <div><dt>Diciembre de 2026</dt><dd>Llevamos la idea a las tiendas online pequeñas y creamos CentinelaX y esta web.</dd></div>
+        <div><dt>Siguiente paso previsto</dt><dd>Probar la puntuación con pedidos inventados y ajustar las reglas.</dd></div>
+      </dl>
+      <p style="margin-top: 24px"><a class="boton" href="../docs/catalogo.pdf" download>Descargar el catálogo</a></p>
+      <!-- Cuando esté la presentación de Guille, quita este comentario:
+      <p style="margin-top: 24px"><a class="boton" href="../docs/presentacion.pdf" download>Descargar la presentación</a></p> -->
+    </section>
+    <section class="seccion contenedor">
+      <h2>Modelo económico: escenario mensual</h2>
+      <p>Simulación académica con supuestos editables, no una previsión real. Los planes se facturan a 0 €, 19 € y 49 € al mes.</p>
+      <div class="calculadora" id="finanzas">
+        <div class="controles">
+          <div class="campo"><label for="free">Clientes Gratis</label><input id="free" type="number" min="0" max="100000" step="1" value="20"></div>
+          <div class="campo"><label for="pro">Clientes Pro</label><input id="pro" type="number" min="0" max="100000" step="1" value="60"></div>
+          <div class="campo"><label for="business">Clientes Business</label><input id="business" type="number" min="0" max="100000" step="1" value="20"></div>
+          <div class="campo"><label for="fijo">Coste fijo mensual (€)</label><input id="fijo" type="number" min="0" max="1000000" step="0.01" value="1000"></div>
+          <div class="campo"><label for="variable">Coste por cliente (€)</label><input id="variable" type="number" min="0" max="100000" step="0.01" value="3"></div>
+        </div>
+        <p id="finance-error" class="error" hidden>Introduce valores válidos y no negativos.</p>
+        <div class="finanzas-resultados" id="finance-result" aria-live="polite">
+          <div class="ficha">Facturación<strong id="finance-income"></strong></div>
+          <div class="ficha">Costes hipotéticos<strong id="finance-cost"></strong></div>
+          <div class="ficha">Margen antes de impuestos<strong id="finance-balance"></strong></div>
+        </div>
+        <p class="nota" style="margin-top:20px">Los costes son hipótesis ilustrativas. No incluyen todos los gastos ni impuestos de una empresa real.</p>
+      </div>
+    </section>
+    <section class="colina fondo-revisar">
+      <div class="contenedor">
+        <h2>Estructura</h2>
+        <p>Dirección, operaciones y finanzas marcan el rumbo. De ahí dependen dos áreas: tecnología y producto, y marketing y diseño. El modelo de negocio es una suscripción mensual según el número de pedidos.</p>
+        <a class="boton" href="team.html">Ver el organigrama</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="product.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="startup.html">La startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="contact.html">Contacto</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="legal.html">Información legal</a></li>
+          <li><a href="sitemap.html">Mapa web</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

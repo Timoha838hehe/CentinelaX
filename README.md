@@ -99,7 +99,20 @@ Seleccionamos cuatro referentes reales del sector; CentinelaX no mantiene acuerd
 
 ## Identidad visual y marca
 
-`[COMPLETAR: Guille]`
+La marca parte de la palabra «centinela», alguien que vigila. Por eso el logo es un escudo con un ojo.
+
+- **Violeta oscuro `#1D1433`**: textos, botones y logo.
+- **Verde `#7FD6B8`, amarillo `#FFD24A` y rosa `#FF7D92`**: aprobar, revisar y bloquear. Siempre van junto a la palabra, para no depender solo del color.
+- **Ilustraciones**: una tienda, un control y una puerta cerrada cuentan esas tres decisiones sin palabras. El blog tiene una cartelera y las preguntas frecuentes, una señal.
+
+Los colores están definidos como variables en `css/style.css`. El logo, los iconos y las ilustraciones son SVG y los mockups, WebP, para que pesen poco.
+
+En la primera versión, Guille diseñó una torre de vigilancia en azul porque le transmitía seguridad. Al juntar las páginas, vimos que con un solo color costaba distinguir las tres decisiones. Mantuvimos el escudo con el ojo que había propuesto Tymo porque reunía las ideas de vigilancia y protección, y adaptamos las ilustraciones a la paleta común.
+
+- **Público:** personas que llevan una tienda online pequeña y no tienen equipo antifraude.
+- **Mensaje:** puntuamos cada pedido y te explicamos el porqué.
+- **Tono:** claro y cercano, sin tecnicismos ni promesas de detectar todo el fraude.
+
 
 ## Descripción del trabajo realizado
 
@@ -109,10 +122,34 @@ En la página de producto, Tymo dejó preparados el campo de pedidos y el espaci
 
 ## Aprendizajes
 
-- **Mateo:** aprendí a conectar mi JavaScript con el HTML de otro compañero mediante identificadores comunes y a comprobar los límites de cada plan.
-- **Tymofii:** [Completar con su aprendizaje real].
-- **Guillermo:** [Completar con su aprendizaje real].
+- **Mateo:** Al guardar los dos últimos commits en la rama equivocada, aprendí a mirar en qué rama estaba con `git status` y a comprobar con `git log` dónde se habían guardado. También aprendí a conectar el recomendador con el HTML de Tymo usando los mismos identificadores.
+- **Tymo:** Lo que más me ayudó a entender JavaScript fue hacer que, al cambiar los datos de un pedido, se actualizaran tanto la puntuación como los motivos. También aprendí a separar el código de la demo del banco de pruebas para poder probar muchos pedidos sin introducirlos uno a uno.
+- **Guille:** Lo que más me costó fue aprender a usar Visual Studio Code y GitHub a la vez que intentábamos que las páginas de los tres tuviesen el mismo estilo. Cuando me atascaba, le pedía a Claude que me explicase el error y cómo solucionarlo.
 
 ## Conclusiones
 
-La práctica permite transformar el estudio del fraude en un producto digital con un usuario objetivo, una propuesta de valor y un modelo de negocio. La web estática resulta adecuada para presentar la idea y probar interacciones sin servidor, pero la puntuación sigue siendo orientativa y no sustituye un sistema de prevención validado. La colaboración mediante ramas ayuda a distinguir aportaciones y reducir conflictos; su éxito depende de integrar, probar y explicar el resultado conjuntamente.
+En la primera práctica investigamos cómo se detecta el fraude. En esta tuvimos que pensar qué le serviría a alguien que lleva una tienda pequeña. Por ejemplo, si el país de la tarjeta y el del envío son distintos, puede que alguien esté comprando un regalo para otra persona. Por eso decidimos mostrar los motivos de la puntuación y dejar que la tienda tome la decisión.
+
+Al juntar las páginas vimos que nos habría ahorrado tiempo acordar antes algunos detalles, como el logo y los colores. En cambio, repartirnos el recomendador funcionó bien porque ya sabíamos qué campo iba a leer el JavaScript y dónde se mostraría el resultado.
+
+Si siguiéramos con el proyecto, probaríamos la demo con personas que lleven tiendas online para ver si entienden las recomendaciones. Los 1.000 pedidos inventados nos permiten ver cómo se comportan las reglas, pero no sabemos cuántos pedidos legítimos marcarían por error en una tienda real.
+
+## Uso de inteligencia artificial
+
+### Mateo
+
+- **Herramienta utilizada:** ChatGPT (OpenAI).
+- **Dónde la usé:** para organizar mis tareas, preparar textos y código de mis páginas, trabajar en el recomendador y el simulador económico y entender los comandos de Git.
+- **Qué hice yo:** incorporé los archivos al proyecto, organicé mis cambios en tres ramas y subí los commits a GitHub.
+- **Cómo lo comprobé:** comparé los mensajes de Git Bash con lo que esperaba ver. Así localicé los dos commits que había hecho en `main` y comprobé que también estaban en `mateo/perfil` después de subirlos.
+- **Por qué la elegí:** podía pegar el resultado de la terminal y pedir que me explicara el siguiente paso.
+- **Reflexión crítica:** algunas instrucciones partían de una versión anterior del proyecto. Por ejemplo, al revisar el HTML de Tymo vimos que el campo del recomendador ya estaba creado. Si hubiese pegado el bloque entero otra vez, habría acabado con dos campos iguales.
+
+### Guille
+
+- **Herramienta y versión:** Claude, modelo Claude Opus 5.6 (Anthropic).
+- **Dónde se usó:** los iconos, los mockups y las ilustraciones del blog; código del blog; búsqueda de fuentes; adaptación de todo a la web del grupo. Las páginas parten del borrador que preparó Tymo, y el logo es el de su web. 
+- **Qué hice yo:** Comprobación y lectura de todas las fuentes, decisiones estéticas, segunda redacción de texto tras la IA.
+- **Cómo lo comprobé:** Abriendo las fuentes y leyendo su contenido para comprobar su veracidad.
+- **Por qué esta herramienta y no otra:** Me da enlaces a las fuentes, que puedo comprobar, y es un gran apoyo para explicarme lo que no entiendo y aprender mientras hago el trabajo.
+- **Reflexión crítica:** Me ayudó mucho en el trabajo técnico, pues al ser el primer trabajo real que hago con algunas de estas herramientas necesité asistencia para entenderlas y usarlas. También hizo mucho más fácil encontrar la información, después revisé las fuentes para comprobar su veracidad. Aunque falló en apartados estéticos, algunas instrucciones de cómo abrir o subir documentos.
