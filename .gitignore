@@ -1,0 +1,13 @@
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporales
+*.log
+*.tmp
+*.zip
+
+# El historial exportado sí se entrega
+!changes.log
