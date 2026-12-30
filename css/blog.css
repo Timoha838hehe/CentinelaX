@@ -1,0 +1,17 @@
+/* Blog. Los colores y botones vienen de style.css */
+.entrada { display: flex; flex-direction: column; align-items: flex-start; }
+.entrada h2 { font-size: 1.6rem; margin: 14px 0 .4em; }
+.entrada .fecha { margin: 10px 0 0; }
+
+/* La primera noticia ocupa todo el ancho y destaca en amarillo */
+.entradas .ficha:first-child { grid-column: 1 / -1; padding: clamp(28px, 4vw, 48px); background: var(--revisar); box-shadow: none; }
+.entradas .ficha:first-child h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); max-width: 22ch; }
+
+/* Color de la etiqueta de cada noticia */
+.entrada .etiqueta { background: var(--aprobar-claro); }
+.entradas .ficha:first-child .etiqueta { background: var(--papel); }
+
+/* El desplegable de la noticia queda abajo, para alinear las tarjetas */
+.entrada details { width: 100%; margin: auto 0 0; }
+.entrada h3 { font-size: 1.1rem; margin-bottom: .3em; }
+.entrada ul { margin-top: 0; padding-left: 1.2em; overflow-wrap: anywhere; }

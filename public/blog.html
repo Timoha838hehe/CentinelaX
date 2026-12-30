@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | CentinelaX</title>
+  <meta name="description" content="Noticias y consejos sobre fraude en tiendas online.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/blog.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/blog.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="32" height="32">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="product.html">Producto</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a class="boton" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada-dibujo">
+      <div class="contenedor">
+        <div class="texto">
+          <h1>Noticias para vender más tranquilo</h1>
+          <p class="entradilla">Normativa, datos y consejos sobre fraude online.</p>
+        </div>
+        <img src="../images/cartelera.svg" alt="" width="240" height="220">
+      </div>
+    </section>
+
+    <section class="contenedor" style="padding-block: 40px 80px">
+      <!-- js/blog.js crea los filtros y las noticias a partir de data/blog.json -->
+      <div class="opciones" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+      <p class="nota" id="resultados" aria-live="polite">Cargando noticias...</p>
+      <div class="tarjetas tres entradas" id="noticias"></div>
+      <noscript><p>Activa JavaScript para ver las noticias.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="product.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="startup.html">La startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="contact.html">Contacto</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="legal.html">Información legal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

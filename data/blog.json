@@ -1,0 +1,57 @@
+[
+  {
+    "titulo": "Qué es un falso positivo y por qué cuesta ventas",
+    "fecha": "2026-12-30",
+    "categoria": "Fraude",
+    "resumen": "Bloquear a un cliente honrado también es un error, y a una tienda pequeña le puede salir caro.",
+    "texto": [
+      "Un falso positivo ocurre cuando el sistema toma por fraude una compra legítima. El cliente ve su pago rechazado sin saber por qué, y es posible que no vuelva a intentarlo.",
+      "El problema es conocido. Un estudio del MIT y BBVA probó un modelo nuevo con 1,8 millones de transacciones de un gran banco: los falsos positivos bajaron un 54 % respecto a la solución que el banco ya usaba.",
+      "Por eso CentinelaX no rechaza pedidos por su cuenta. Enseña la puntuación y los motivos, y la tienda decide."
+    ],
+    "fuentes": [
+      { "nombre": "MIT News (2018), Reducing false positives in credit card fraud detection", "url": "https://news.mit.edu/2018/machine-learning-financial-credit-card-fraud-0920" },
+      { "nombre": "Wedge et al., Solving the false positives problem in fraud prediction", "url": "https://dai.lids.mit.edu/wp-content/uploads/2018/07/bbva_ecml.pdf" }
+    ]
+  },
+  {
+    "titulo": "Los estafadores también usan inteligencia artificial",
+    "fecha": "2026-12-29",
+    "categoria": "Fraude",
+    "resumen": "Las voces, los vídeos y los documentos falsos son cada vez más fáciles y baratos de crear.",
+    "texto": [
+      "La IA generativa ha facilitado el engaño: hoy se puede imitar una voz o falsificar un documento sin grandes conocimientos técnicos.",
+      "Deloitte calcula que, en Estados Unidos, las pérdidas por fraude facilitado por esta tecnología podrían pasar de 12.300 millones de dólares en 2023 a 40.000 millones en 2027. Es una previsión, no un dato cerrado.",
+      "Para una tienda pequeña, la lección es no fiarse de una sola señal. Un importe alto no demuestra nada, pero junto a varios intentos de pago y un país poco habitual sí merece una revisión."
+    ],
+    "fuentes": [
+      { "nombre": "Deloitte (2024), Generative AI is expected to magnify the risk of deepfakes and other fraud in banking", "url": "https://www.deloitte.com/us/en/insights/industry/financial-services/deepfake-banking-fraud-risk-on-the-rise.html" }
+    ]
+  },
+  {
+    "titulo": "Por qué hay que poder explicar un bloqueo",
+    "fecha": "2026-12-28",
+    "categoria": "Normativa",
+    "resumen": "Una sentencia europea recuerda que una puntuación automática puede ser ya una decisión.",
+    "texto": [
+      "El artículo 22 del RGPD limita las decisiones basadas solo en un tratamiento automatizado cuando afectan de forma importante a una persona.",
+      "En diciembre de 2023, el Tribunal de Justicia de la UE lo aplicó a SCHUFA, una empresa alemana que puntúa la solvencia. Concluyó que la propia puntuación cuenta como decisión automatizada si quien la recibe le da un papel determinante.",
+      "El caso trata de créditos, no de tiendas online, pero deja una idea útil: una puntuación debe poder explicarse y una persona debe poder revisarla. CentinelaX muestra los motivos y deja la última palabra a la tienda."
+    ],
+    "fuentes": [
+      { "nombre": "Tribunal de Justicia de la UE (2023), comunicado de prensa 186/23", "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230186es.pdf" }
+    ]
+  },
+  {
+    "titulo": "Cómo leer la puntuación de CentinelaX",
+    "fecha": "2026-12-27",
+    "categoria": "Producto",
+    "resumen": "De 0 a 100, tres tramos y una recomendación para cada pedido.",
+    "texto": [
+      "Cada pedido recibe una puntuación de riesgo. De 0 a 39 recomendamos aprobarlo, de 40 a 69 revisarlo y de 70 a 100 bloquearlo.",
+      "La puntuación sale de cuatro señales: el importe, el país, la hora y los intentos de pago. Junto al número aparece lo que ha sumado cada una.",
+      "Si un pedido queda en revisión, lo más práctico es escribir al cliente y confirmar los datos antes de enviarlo."
+    ],
+    "fuentes": []
+  }
+]
