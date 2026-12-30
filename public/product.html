@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | CentinelaX</title>
+  <meta name="description" content="Problema, funciones, funcionamiento, casos de uso y planes de CentinelaX.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/pricing.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="../index.html"><img src="../images/logo.svg" alt="" width="32" height="32">CentinelaX</a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="navegacion">Menú</button>
+      <nav class="navegacion" id="navegacion" aria-label="Principal">
+        <ul class="menu">
+          <li><a href="product.html" aria-current="page">Producto</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="boton" href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada-dibujo">
+      <div class="contenedor">
+        <div class="texto">
+          <h1>Una nota de riesgo para cada pedido</h1>
+          <p class="entradilla">CentinelaX mira los pedidos de tu tienda online y te dice cuáles puedes enviar y cuáles conviene revisar.</p>
+        </div>
+        <img src="../images/tienda.svg" alt="" width="240" height="220">
+      </div>
+    </section>
+
+    <section class="colina fondo-bloquear">
+      <div class="contenedor dos">
+        <h2>El problema: el fraude se descubre tarde</h2>
+        <div>
+          <p>Alguien compra con una tarjeta robada. Tú envías el paquete. Semanas después, el titular reclama y te quedas sin el producto y sin el dinero.</p>
+          <p>Revisar cada pedido a mano lleva tiempo, y rechazar los raros por sistema espanta a clientes buenos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <h2>Cómo funciona</h2>
+      <ol class="tarjetas tres">
+        <li class="ficha menta"><img src="../images/tienda.svg" alt="" width="240" height="220"><h3>1. Entra un pedido</h3><p>CentinelaX lee cuatro datos: importe, país, hora e intentos de pago.</p></li>
+        <li class="ficha sol"><img src="../images/control.svg" alt="" width="240" height="220"><h3>2. Calcula el riesgo</h3><p>Cada señal sospechosa suma puntos. El total va de 0 a 100.</p></li>
+        <li class="ficha rosa"><img src="../images/puerta.svg" alt="" width="240" height="220"><h3>3. Te recomienda</h3><p>Hasta 39, aprobar. De 40 a 69, revisar. Desde 70, bloquear.</p></li>
+      </ol>
+      <div class="botones"><a class="boton" href="demo.html">Probarlo en la demo</a></div>
+    </section>
+
+    <section class="seccion contenedor">
+      <h2>Funcionalidades principales</h2>
+      <div class="tarjetas tres">
+        <div class="ficha menta"><h3>Puntuación de 0 a 100</h3><p>Una sola cifra para ordenar los pedidos por riesgo.</p></div>
+        <div class="ficha sol"><h3>Motivos claros</h3><p>Ves qué señales han subido la nota de cada pedido.</p></div>
+        <div class="ficha rosa"><h3>Tú tienes la última palabra</h3><p>No cancela nada solo: recomienda y tú decides.</p></div>
+        <div class="ficha sol"><h3>Sin programar</h3><p>Pensado para conectarse a tu tienda desde un panel sencillo.</p></div>
+        <div class="ficha rosa"><h3>Límites a tu medida</h3><p>Puedes ser más estricto o más flexible según lo que vendas.</p></div>
+        <div class="ficha menta"><h3>Trato justo</h3><p>Mira si el país de envío y el de la tarjeta coinciden, nunca de qué país se trata.</p></div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor">
+      <h2>Casos de uso</h2>
+      <div class="tarjetas tres">
+        <div class="ficha"><h3>Tienda de electrónica</h3><p>Entran dos móviles caros a las tres de la mañana, tras cinco intentos de pago. Se recomienda bloquear.</p></div>
+        <div class="ficha"><h3>Tienda de regalos</h3><p>Alguien compra desde España para su hermana en Francia. Se recomienda revisar, y basta con un correo para aprobarlo.</p></div>
+        <div class="ficha"><h3>Tienda de ropa</h3><p>Una clienta hace su pedido de siempre. Se aprueba y nadie pierde el tiempo.</p></div>
+      </div>
+    </section>
+
+    <section class="seccion contenedor" id="planes">
+      <h2>Planes</h2>
+      <p>Pagas según los pedidos que recibes al mes. Precios orientativos de una empresa ficticia.</p>
+      <div class="planes">
+        <div class="plan">
+          <h3>Gratis</h3>
+          <p class="precio">0 € <small>al mes</small></p>
+          <ul class="lista"><li>50 pedidos al mes</li><li>Puntuación y motivos</li><li>Ayuda por correo</li></ul>
+          <a class="boton" href="contact.html">Empezar</a>
+        </div>
+        <div class="plan destacado">
+          <h3>Pro</h3>
+          <p class="precio">19 € <small>al mes</small></p>
+          <ul class="lista"><li>1.000 pedidos al mes</li><li>Todo lo de Gratis</li><li>Límites a tu medida</li></ul>
+          <a class="boton" href="contact.html?motivo=demo">Pedir una demo</a>
+        </div>
+        <div class="plan rosa">
+          <h3>Business</h3>
+          <p class="precio">49 € <small>al mes</small></p>
+          <ul class="lista"><li>5.000 pedidos al mes</li><li>Todo lo de Pro</li><li>Atención prioritaria</li></ul>
+          <a class="boton" href="contact.html?motivo=demo">Pedir una demo</a>
+        </div>
+      </div>
+
+      <!-- Recomendador de plan: lo activa js/pricing.js (Mateo). Sin ese archivo no se ve. -->
+      <div class="calculadora" id="recomendador" hidden>
+        <h3>¿Qué plan te conviene?</h3>
+        <div class="campo" style="max-width: 300px">
+          <label for="pedidos">Pedidos al mes</label>
+          <input type="number" id="pedidos" min="0" step="1" value="300" inputmode="numeric">
+        </div>
+        <p class="resultado" id="plan-recomendado" aria-live="polite"></p>
+      </div>
+      <!-- Cuando esté el catálogo de Mateo, quita este comentario:
+      <p style="margin-top: 24px"><a href="../docs/catalogo.pdf" download>Descargar el catálogo en PDF</a></p> -->
+    </section>
+
+    <section class="colina fondo-revisar">
+      <div class="contenedor">
+        <h2>¿Lo probamos con tu tienda?</h2>
+        <p>Cuéntanos qué vendes y te enseñamos cómo puntuaría CentinelaX tus pedidos.</p>
+        <a class="boton" href="contact.html?motivo=demo">Pedir una demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <h2>CentinelaX</h2>
+        <p class="nota">Startup ficticia creada para una práctica de la Universidad Francisco de Vitoria. No vende ningún servicio real.</p>
+      </div>
+      <nav aria-label="Producto">
+        <h2>Producto</h2>
+        <ul>
+          <li><a href="product.html">Cómo funciona</a></li>
+          <li><a href="demo.html">Demo</a></li>
+          <li><a href="product.html#planes">Planes</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Empresa">
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="startup.html">La startup</a></li>
+          <li><a href="team.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="partners.html">Socios</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Ayuda y legal">
+        <h2>Ayuda y legal</h2>
+        <ul>
+          <li><a href="contact.html">Contacto</a></li>
+          <li><a href="faq.html">Preguntas frecuentes</a></li>
+          <li><a href="legal.html">Información legal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
