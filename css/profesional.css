@@ -1,61 +1,16 @@
-/* Propuesta corporativa: se carga después de las hojas existentes.
-   Mantiene las clases, el paisaje interactivo y el banco de pruebas. */
-:root {
-  --tinta: #152537;
-  --tinta-suave: #506174;
-  --aprobar: #a9dbc9;
-  --revisar: #f0d093;
-  --bloquear: #eab0ba;
-  --aprobar-claro: #eef7f4;
-  --revisar-claro: #fff7e8;
-  --bloquear-claro: #fbf0f2;
-  --cielo: #eef4f7;
-  --linea: #dce5ec;
-  --radio: 12px;
-  --sombra: 0 2px 6px #1525370a, 0 9px 28px #1525370c;
-  --titulos: "Instrument Sans", system-ui, sans-serif;
-  --acento: #07695e;
+/* El simulador comparte la paleta y las tipografías de style.css. */
+.finanzas-resultados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+  margin-top: 24px;
 }
-body {font-size:16px;background:#fff}
-h1,h2,h3{letter-spacing:-.04em}
-h2{font-size:clamp(1.7rem,3vw,2.4rem)}
-.entradilla {color:var(--tinta-suave);font-size:1.12rem}
-.cabecera{border-bottom:1px solid var(--linea);box-shadow:none}
-.logo{font-size:1.32rem;letter-spacing:-.04em}
-.menu a{font-size:.92rem;font-weight:600}
-.menu a[aria-current]:not(.boton)::after{height:2px;background:var(--acento)}
-.boton{border:1px solid var(--acento);background:var(--acento);border-radius:8px;min-height:44px;padding:12px 20px}
-.boton:hover{background:#07574f;transform:none;box-shadow:none}
-.boton-claro{background:white;color:var(--tinta);border-color:var(--linea)}
-.boton-claro:hover{background:#f4f7fa}
-.portada-dibujo{background:#e8eff4;border-bottom:1px solid var(--linea)}
-.portada-dibujo .contenedor{padding-block:clamp(35px,5vw,68px);align-items:center}
-.portada-dibujo .texto{padding-bottom:0}
-.portada-dibujo img{max-height:180px;width:auto;margin:auto;opacity:.8}
-.colina{border-radius:0;padding-block:clamp(44px,6vw,78px)}
-.colina.fondo-bloquear{background:#fdf0f2}
-.colina.fondo-revisar{background:#eef7f4}
-.colina.fondo-aprobar{background:#eef7f4}
-.ficha{border:1px solid var(--linea);box-shadow:var(--sombra)}
-.ficha.menta,.ficha.sol,.ficha.rosa{border:1px solid var(--linea);box-shadow:none;background:#fff}
-.ficha > img{height:100px}
-.plan,.plan.rosa{background:white;border:1px solid var(--linea)}
-.plan.destacado{background:#eef7f4;border:2px solid var(--acento);padding-block:32px}
-.planes{align-items:stretch}
-.calculadora{background:#eef4f7;border:1px solid var(--linea)}
-.pie{background:var(--tinta);padding-block:48px}
-.pie .nota{color:#c6d4df}
-.cielo{background:linear-gradient(#e9f1f5,#f4f8fa)}
-.cielo .inicio{padding-block:56px 20px}
-.paisaje .edificio,.paisaje .arbol,.paisaje .estaca,.nube{opacity:.68}
-.paisaje svg path[fill="#7fd6b8"]{fill:var(--aprobar)}
-.paisaje svg path[fill="#ffd24a"]{fill:var(--revisar)}
-.paisaje svg path[fill="#ff7d92"]{fill:var(--bloquear)}
-.pago.ejemplo{animation:none}
-.campo input,.campo select,.campo textarea{border:1px solid #aebccd;border-radius:8px}
-.opciones button{border-radius:8px}
-:focus-visible{outline:3px solid #198b7d}
-.finanzas-resultados{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
-.finanzas-resultados strong{display:block;font-size:clamp(1.35rem,2.5vw,2rem)}
-@media(max-width:760px){.portada-dibujo img{max-height:104px;margin-inline:0 auto}.finanzas-resultados{grid-template-columns:1fr}.cielo .inicio{padding-block:28px 14px}.pie{padding-block:32px}}
-.logo::before{content:"";width:22px;height:22px;border:2px solid var(--acento);border-radius:5px;transform:rotate(-8deg)}
+.finanzas-resultados[hidden] { display: none; }
+.finanzas-resultados .ficha { padding: 20px; }
+.finanzas-resultados strong {
+  display: block;
+  margin-top: 8px;
+  font: 700 clamp(1.35rem, 2.5vw, 2rem)/1.2 var(--titulos);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
